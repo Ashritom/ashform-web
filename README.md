@@ -115,10 +115,10 @@ The web application and browser extensions share core functionality while adapti
 | Platform | Status |
 |---|---|
 | Web application | Available |
-| Microsoft Edge | Submitted for review |
-| Google Chrome | Submitted for review |
+| Microsoft Edge | [Available via Chrome Web Store](https://chromewebstore.google.com/detail/ancaacbobjaionbblnapmgelkbpmhoeb); Edge Add-ons listing under review |
+| Google Chrome | [Published - Install now](https://chromewebstore.google.com/detail/ancaacbobjaionbblnapmgelkbpmhoeb) |
 
-Official extension store links will be added following approval.
+AShform v1.2.5 is officially published on the Chrome Web Store. Installation has been tested on Google Chrome and Microsoft Edge. Compatibility testing for other browsers is pending.
 
 ## Getting Started
 
